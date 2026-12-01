@@ -87,7 +87,21 @@
 ---
 
 ### 📊 GitHub Activity & Metrics
+
 <div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=chandra-akash&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" />
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=chandra-akash&layout=compact&theme=tokyonight&hide_border=true" />
+  <img height="28" src="https://komarev.com/ghpvc/?username=chandra-akash&base=1598&label=PROFILE+VIEWS&color=0284c7&style=for-the-badge" alt="Profile Views" />
+  <a href="https://akash-chandra-portfolio.vercel.app/" style="text-decoration:none;"><img height="28" src="https://img.shields.io/badge/PORTFOLIO-LIVE_SITE-38bdf8?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/akash-chandra-0a0622207/" style="text-decoration:none;"><img height="28" src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=chandra-akash&theme=tokyonight&hide_border=true&border_radius=8" alt="GitHub Streak" />
+</div>
+
+<br/>
+
+<div align="center">
+  <img height="180em" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=chandra-akash&theme=tokyonight" alt="GitHub Profile Details & Contribution Graph" />
 </div>
